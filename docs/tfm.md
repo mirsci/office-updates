@@ -1,3 +1,11 @@
+Kumo forecast plots with multi-channels
+
+<img width="1391" height="690" alt="image" src="https://github.com/user-attachments/assets/6288976e-3e42-4186-99b8-c18c9e7f47b9" />
+
+
+<img width="1389" height="990" alt="image" src="https://github.com/user-attachments/assets/e8f07d4f-89b2-4604-9008-8c3104e61a4f" />
+
+
 ## Transaction foundational models components
 
 The main topical stack is:
